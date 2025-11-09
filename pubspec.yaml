@@ -1,0 +1,29 @@
+name: my_app
+description: A new Flutter project
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mqtt_client: ^10.2.0
+  fl_chart: ^0.68.0
+  percent_indicator: ^4.2.3
+  audioplayers: ^6.0.0
+  excel: ^2.0.0
+  http: ^1.2.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/sound/alarm.mp3
+    - assets/sensor_data/power_data.xlsx
